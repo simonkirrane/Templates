@@ -78,7 +78,7 @@ export const toolConfig: Record<
 > = {
   Confluence: {
     cta: "Get Confluence template",
-    destination: "https://www.kolekti.com/resources/templates",
+    destination: "https://www.simonkirrane.com/",
   },
   Notion: {
     cta: "Get Notion template",
