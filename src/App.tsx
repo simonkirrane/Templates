@@ -20,7 +20,7 @@ function Header({
     <header className="hub-header">
       <div className="hub-header-main">
         <button className="hub-wordmark" onClick={onHome}>
-<span className="sk-monogram">SK</span>
+<img src="/favicon.webp" alt="Simon Kirrane" />
           <span>
             Simon Kirrane
             <small>Template Library</small>
