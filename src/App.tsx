@@ -196,9 +196,9 @@ function HomePage({
         </div>
         <div className="hub-hero-intro">
           <p>
-            Battle-tested operational frameworks, Notion systems and Confluence
-            assets built for high-growth teams, content leaders and people who
-            make things happen.
+Notion systems, frameworks and templates 
+for high-growth teams and optimised workflows.
+
           </p>
           <div className="hero-note">
             <span>{templates.length}</span>
@@ -214,8 +214,9 @@ function HomePage({
             <h2>Find your starting point.</h2>
           </div>
           <p>
-            Three focused systems to begin with. Search by task, tool or
-            audience—each asset is designed to survive contact with a real team.
+            Search by task, tool or audience, each template 
+            is designed to survive contact with a real team 
+            with real work and real pressures.
           </p>
         </div>
 
