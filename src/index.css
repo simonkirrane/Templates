@@ -1067,3 +1067,17 @@ position: static;
     transition: none;
   }
 }
+.sk-monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #1c1917;
+  color: #f7f4ef;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: -0.03em;
+  border-radius: 2px;
+}
